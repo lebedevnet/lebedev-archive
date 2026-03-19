@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About / CV — Andrey Lebedev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="about">
+  <header class="site-header container">
+    <div class="header-bar">
+      <div class="brand">
+        <div class="brand-title" data-site-title></div>
+        <div class="brand-subtitle" data-site-role></div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="photo.html">Photo</a>
+        <a href="music.html">Music</a>
+        <a href="about.html">About / CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page container stack-space">
+    <section class="page-head">
+      <span class="label">Resume page</span>
+      <h1 class="big-title" data-page-title></h1>
+      <p class="body-text muted" data-page-intro></p>
+    </section>
+
+    <section class="two-col">
+      <article class="card card-paper">
+        <div class="section-block">
+          <span class="label">Experience</span>
+          <h2 class="mid-title" data-company></h2>
+          <p class="body-text"><strong data-role></strong><br><span class="mini-note" data-period></span></p>
+          <ul class="list" data-points></ul>
+        </div>
+      </article>
+
+      <div class="stack-space">
+        <article class="card card-yellow">
+          <div class="section-block">
+            <span class="label">Education</span>
+            <div class="card-grid" data-education></div>
+          </div>
+        </article>
+
+        <article class="card card-green">
+          <div class="section-block">
+            <span class="label">Languages</span>
+            <div class="tools-grid" data-languages></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card card-dark">
+      <div class="section-block">
+        <span class="label">Skills</span>
+        <h2 class="mid-title">Tools, systems and practical competencies</h2>
+        <div class="tools-grid" data-skills style="margin-top:20px"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

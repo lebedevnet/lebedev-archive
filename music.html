@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music archive — Andrey Lebedev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="music">
+  <header class="site-header container">
+    <div class="header-bar">
+      <div class="brand">
+        <div class="brand-title" data-site-title></div>
+        <div class="brand-subtitle" data-site-role></div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="photo.html">Photo</a>
+        <a href="music.html">Music</a>
+        <a href="about.html">About / CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page container stack-space">
+    <section class="page-head">
+      <span class="label">Template page</span>
+      <h1 class="big-title" data-page-title></h1>
+      <p class="body-text muted" data-page-intro></p>
+    </section>
+
+    <section class="releases-grid" data-releases></section>
+  </main>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

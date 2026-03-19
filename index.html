@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andrey Lebedev — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <header class="site-header container">
+    <div class="header-bar">
+      <div class="brand">
+        <div class="brand-title" data-site-title></div>
+        <div class="brand-subtitle" data-site-role></div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="photo.html">Photo</a>
+        <a href="music.html">Music</a>
+        <a href="about.html">About / CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page container stack-space">
+    <section class="hero-grid">
+      <article class="card card-paper">
+        <div class="section-block stack-space">
+          <span class="label" data-hero-label></span>
+          <div class="id-grid">
+            <div class="avatar-frame"><img data-avatar alt="Avatar"></div>
+            <div>
+              <h1 class="big-title" data-hero-title></h1>
+              <p class="body-text muted" data-hero-text></p>
+              <div class="id-meta">
+                <div><strong>Email</strong><br><span data-email></span></div>
+                <div><strong>Telegram</strong><br><span data-telegram></span></div>
+                <div><strong>Location</strong><br><span data-location></span></div>
+                <div><strong>Type</strong><br>Portfolio website</div>
+              </div>
+              <div class="badges" data-badges></div>
+            </div>
+            <div class="poster-frame"><img data-id-sticker alt="ID sticker"></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="poster-stack">
+        <article class="card" data-poster>
+          <div class="poster-inner">
+            <h3 data-poster-title></h3>
+            <p data-poster-text></p>
+          </div>
+        </article>
+        <article class="card" data-poster>
+          <div class="poster-inner">
+            <h3 data-poster-title></h3>
+            <p data-poster-text></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card card-yellow">
+      <div class="section-block">
+        <span class="label">Core expertise</span>
+        <h2 class="mid-title">Education, skills and practical work — but packaged like a portfolio.</h2>
+        <p class="body-text muted" data-expertise-intro></p>
+      </div>
+    </section>
+
+    <section class="card-grid" data-expertise-cards></section>
+
+    <section class="two-col">
+      <article class="card card-dark">
+        <div class="section-block stack-space">
+          <div>
+            <span class="label">Professional block</span>
+            <h2 class="mid-title" data-profile-title></h2>
+            <p class="body-text" data-profile-text></p>
+          </div>
+          <div class="stats-grid" data-stats></div>
+        </div>
+      </article>
+
+      <article class="card card-green">
+        <div class="section-block stack-space">
+          <div class="image-slot"><img data-hello-poster alt="Hello poster"></div>
+          <div>
+            <span class="label">Toolbox</span>
+            <h2 class="mid-title">Software and working stack</h2>
+          </div>
+          <div class="tools-grid" data-tools></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="card card-orange">
+      <div class="section-block">
+        <span class="label">Sections</span>
+        <h2 class="mid-title" data-cta-title></h2>
+        <p class="body-text muted" data-cta-text></p>
+        <div class="footer-note">
+          Открой страницы <strong>Photo</strong>, <strong>Music</strong> и <strong>About / CV</strong>. Там уже есть готовые шаблоны и заглушки, которые можно заменить своими материалами.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
